@@ -90,7 +90,7 @@ Download and install the Arduino IDE from [arduino.cc](https://www.arduino.cc/en
 
 ### 5. Upload the Code
 
-1. Open `esp32-packet-sniffer.ino` in Arduino IDE
+1. Open `PacketPeek.ino` in Arduino IDE
 2. Click the **Upload** button (→ arrow icon) or press **Ctrl+U** (Windows/Linux) or **Cmd+U** (Mac)
 3. Wait for compilation and upload to complete
 4. You should see "Hard resetting via RTS pin..." when upload is successful
